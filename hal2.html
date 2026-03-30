@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pilih Desa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:linear-gradient(135deg,#fff5f8,#ffe4ec);
+}
+
+/* HEADER */
+.header{
+    padding:30px 20px;
+    background:linear-gradient(135deg,#f8bbd0,#f48fb1);
+    color:white;
+    text-align:center;
+    border-radius:0 0 35px 35px;
+}
+
+/* LIST */
+.list{
+    padding:15px;
+}
+
+.item{
+    background:white;
+    border-radius:20px;
+    padding:15px;
+    margin-bottom:15px;
+    display:flex;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(236,64,122,0.15);
+}
+
+.item img{
+    width:50px;
+    margin-right:10px;
+}
+
+/* NAVBAR */
+.navbar{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    background:#ec407a;
+    display:flex;
+    justify-content:space-around;
+    padding:12px 0;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <p id="tanggal"></p>
+    <h1>APLIKASI KADER POSYANDU</h1>
+    <span>Silahkan pilih lokasi pendataan</span>
+</div>
+
+<div class="list">
+<div class="item">Desa Locare</div>
+<div class="item">Desa Curahpoh</div>
+<div class="item">Desa Kupang</div>
+<div class="item">Desa Jetis</div>
+</div>
+
+
+
+<script>
+const hari = new Date().toLocaleDateString("id-ID", {
+    weekday:"long",
+    day:"numeric",
+    month:"long",
+    year:"numeric"
+});
+document.getElementById("tanggal").innerText = hari;
+</script>
+
+</body>
+</html>

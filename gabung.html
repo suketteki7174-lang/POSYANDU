@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>APLIKASI KADER POSYANDU</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:linear-gradient(135deg,#fff5f8,#ffe4ec);
+}
+
+/* HEADER */
+.header{
+    padding:30px 20px;
+    background:linear-gradient(135deg,#f8bbd0,#f48fb1);
+    color:white;
+    text-align:center;
+    border-radius:0 0 35px 35px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.header h1{
+    font-size:20px;
+    font-weight:700;
+}
+
+.header span{
+    font-size:12px;
+}
+
+/* BANNER */
+.banner{
+    margin:15px;
+    background:#fde4ec;
+    border-radius:20px;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* BUTTON */
+.btn{
+    margin-top:10px;
+    background:#ec407a;
+    color:white;
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    text-decoration:none;
+    display:inline-block;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <p id="tanggal"></p>
+    <h1>APLIKASI KADER POSYANDU</h1>
+    <span>KECAMATAN CURAHDAMI KAB. BONDOWOSO</span>
+</div>
+
+<div class="banner">
+    <div>
+        <h3>HAlLO ...KADER POSYANDU</h3>
+        <h3>SILAHKAN PILIH MENU</h3>
+
+        <!-- LINK KE HAL2 -->
+        <a href="hal2.html" class="btn">PILIH DESA</a>
+    </div>
+
+    <img src="https://cdn-icons-png.flaticon.com/512/9953/9953557.png" width="80">
+</div>
+
+<script>
+const hari = new Date().toLocaleDateString("id-ID", {
+    weekday:"long",
+    day:"numeric",
+    month:"long",
+    year:"numeric"
+});
+document.getElementById("tanggal").innerText = hari;
+</script>
+
+</body>
+</html>
